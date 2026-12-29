@@ -1,0 +1,40 @@
+# Heavy media & video exports (keep in Drive/local storage, never in Git)
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.psd
+*.aep
+*.prproj
+*.zip
+
+# Data sheets & records (keep in Google Sheets/Drive, never in Git)
+*.csv
+*.xlsx
+
+# Secrets & environment variables
+.env
+.env.*
+wp-config.php
+*.key
+*.pem
+secrets.json
+
+# Node & build artifacts
+node_modules/
+dist/
+build/
+.cache/
+*.log
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
